@@ -243,5 +243,8 @@
     "./layers/transit/source": "./src/layers/transit/source.js",
     "./sources/transit-service": "./src/sources/transitService.js",
     "./sources/map-features": "./src/sources/overpassFeatures.js"
+  },
+  "overrides": {
+    "dompurify": "3.5.1"
   }
 }
